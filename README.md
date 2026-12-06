@@ -461,6 +461,7 @@ Those cases will be supported later through additional agent backends without ch
 
 - [Architecture](docs/architecture.md)
 - [CLI reference](docs/cli.md)
+- [Systemd user service](contrib/systemd/README.md)
 - [Python packaging decision](docs/decisions/0001-python-hatchling-package.md)
 - [Loopback snapshot decision](docs/decisions/0002-loopback-git-snapshot.md)
 
